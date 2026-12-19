@@ -4,6 +4,8 @@ on:
   push:
     tags:
       - 'v*'
+  # Started by the Release workflow on the tag it has just created.
+  workflow_dispatch:
 
 permissions:
   contents: write
